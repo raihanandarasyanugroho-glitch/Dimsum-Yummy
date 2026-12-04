@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Artikel dan informasi seputar dimsum, bisnis kuliner, promosi, dan tips memilih dimsum dari Dimsum Yum.">
+<title>Artikel & Informasi — Dimsum Yum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff5e9;--cream2:#ffead2;--orange:#ff6900;--orange2:#ff8b20;--brown:#48200e;--brown2:#6c3921;--white:#fffdfa;--shadow:0 12px 30px rgba(117,57,15,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Nunito,Arial,sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+.topbar{position:sticky;top:0;z-index:20;background:rgba(255,248,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(100,48,16,.08)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:23px;white-space:nowrap}.brand-mark{font-size:30px}.links{display:flex;align-items:center;gap:22px}.links a{font-weight:800;font-size:14px;transition:.2s}.links a:hover{color:var(--orange)}.nav-cta{background:var(--orange);color:white;padding:12px 18px;border-radius:30px;font-weight:900;white-space:nowrap}.menu-toggle{display:none;border:0;background:var(--cream2);border-radius:10px;padding:10px;font-size:20px;color:var(--brown)}
+.article-hero{background:linear-gradient(135deg,#fff0d8,#ffd7a7);padding:76px 0 68px;text-align:center}.eyebrow{color:var(--orange);font-weight:900;letter-spacing:3px;text-transform:uppercase;font-size:13px}.article-hero h1{font-size:clamp(38px,6vw,62px);line-height:1.08;margin:14px 0;color:var(--brown)}.article-hero p{max-width:650px;margin:0 auto;color:var(--brown2);font-size:18px;line-height:1.7}
+.article-section{padding:64px 0 80px}.section-heading{text-align:center;margin-bottom:36px}.section-heading h2{font-size:clamp(28px,4vw,38px);margin:0 0 8px}.section-heading p{margin:0;color:#8a654d}.article-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.article-card{background:var(--white);border:1px solid #f3dfc9;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}.article-card:hover{transform:translateY(-5px);box-shadow:0 18px 38px rgba(117,57,15,.16)}.article-image{display:block;height:220px;background:#f5dfc8;overflow:hidden}.article-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.article-card:hover img{transform:scale(1.04)}.article-content{padding:22px;display:flex;flex:1;flex-direction:column;align-items:flex-start}.article-meta{font-size:12px;color:#a0785d;font-weight:800;margin-bottom:10px}.article-meta span{color:var(--orange);padding:0 5px}.article-content h2{font-size:20px;line-height:1.35;margin:0 0 12px;color:var(--brown)}.article-content h2 a:hover{color:var(--orange)}.article-content p{font-size:14px;line-height:1.7;color:#80634e;margin:0 0 18px}.read-more{margin-top:auto;color:var(--orange);font-weight:900;font-size:14px}.read-more span{font-size:18px;margin-left:5px}.back-home{text-align:center;margin-top:42px}.back-home a{display:inline-block;padding:13px 24px;border-radius:30px;background:var(--brown);color:#fff;font-weight:900}
+.contact-footer{background:#48200e;color:#fff;padding:54px 0 20px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1.2fr;gap:38px}.footer-brand{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:900}.footer-intro{color:#f3d9c5;line-height:1.7;max-width:360px}.contact-footer h2{font-size:18px;margin:0 0 16px;color:#fff}.footer-links,.contact-details{display:flex;flex-direction:column;gap:11px}.footer-links a,.contact-details a,.contact-details span{color:#f3d9c5;font-size:14px;line-height:1.6}.footer-links a:hover,.contact-details a:hover{color:#ff9b4a}.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:35px;padding-top:18px;text-align:center;color:#e9cbb4;font-size:13px}
+@media(max-width:900px){.article-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:12px}.links a{font-size:12px}.nav-cta{display:none}}
+@media(max-width:650px){.nav{min-height:68px}.menu-toggle{display:block}.links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff8ef;padding:18px 5%;box-shadow:0 12px 20px rgba(72,32,14,.1);flex-direction:column;align-items:flex-start}.links.open{display:flex}.links a{font-size:15px}.article-hero{padding:58px 0}.article-grid{grid-template-columns:1fr}.article-image{height:230px}.footer-grid{grid-template-columns:1fr;gap:24px}}
+.brand-mark{background:none!important;width:54px!important;height:54px!important;font-size:0!important;overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}.brand>span:last-child{white-space:nowrap}@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important}.brand{font-size:22px}}@media(max-width:400px){.brand{font-size:18px;gap:8px}.brand-mark{width:40px!important;height:40px!important}.nav-cta[data-cart-open]{padding:8px 10px!important;margin-right:2px!important;gap:5px!important}}</style></head><body>
+<header class="topbar"><div class="container nav">
+<a class="brand" href="index-dimsum-yum-footer-baru.html#beranda"><span class="brand-mark"><img src="./wp-content/uploads/2026/10/logo-dimsum-yum.png" alt="Logo Dimsum Yum"></span><span>Dimsum Yum</span></a>
+<nav class="links" id="navLinks"><a href="index-dimsum-yum-footer-baru.html#beranda">⌂ Beranda</a><a href="menu.html">♨ Menu</a><a href="tentang.html">ⓘ Tentang</a><a href="artikel.html" aria-current="page">▤ Artikel</a><a href="via-online.html">⌖ Via Online</a><a href="hubungi-kami.html">✉ Kontak</a></nav>
+<button class="nav-cta" type="button" data-cart-open aria-label="Buka keranjang"><span aria-hidden="true">🛒</span><span class="cart-label">Keranjang</span><span class="cart-badge" data-cart-count>0</span></button>
+<button aria-label="Buka menu" class="menu-toggle" id="menuToggle">☰</button>
+</div></header>
+<main>
+<section class="article-hero"><div class="container"><div class="eyebrow">Cerita & Inspirasi</div><h1>Artikel Dimsum Yum</h1><p>Temukan informasi, inspirasi, dan tips menarik seputar dunia dimsum serta bisnis kuliner.</p></div></section>
+<section class="article-section"><div class="container"><div class="section-heading"><h2>Artikel & Informasi</h2><p>Wawasan lezat untuk menemani perjalanan kulinermu.</p></div><div class="article-grid"><article class="article-card">
+  <a class="article-image" href="strategi-promosi-media-sosial.html"><img src="./dimsum-mentai-hero.webp" alt="Strategi Promosi Bisnis Dimsum melalui Media Sosial" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="strategi-promosi-media-sosial.html">Strategi Promosi Bisnis Dimsum melalui Media Sosial</a></h2>
+   <p>Persaingan dalam bisnis kuliner membuat pelaku usaha perlu memikirkan cara agar…</p>
+   <a class="read-more" href="strategi-promosi-media-sosial.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="sejarah-dimsum.html"><img src="./dimsum-yum-story.webp" alt="Sejarah Dimsum dan Perkembangannya di Indonesia" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="sejarah-dimsum.html">Sejarah Dimsum dan Perkembangannya di Indonesia</a></h2>
+   <p>Dimsum merupakan salah satu hidangan yang dikenal luas oleh pencinta kuliner…</p>
+   <a class="read-more" href="sejarah-dimsum.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="peluang-bisnis-dimsum.html"><img src="./dimsum-mentai-hero.webp" alt="Peluang Bisnis Dimsum Kekinian dan Tips Memulai Usaha dari Rumah" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="peluang-bisnis-dimsum.html">Peluang Bisnis Dimsum Kekinian dan Tips Memulai Usaha dari Rumah</a></h2>
+   <p>Bisnis kuliner menjadi salah satu bidang usaha yang menarik untuk dipelajari…</p>
+   <a class="read-more" href="peluang-bisnis-dimsum.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="kemasan-dimsum.html"><img src="./dimsum-yum-story.webp" alt="Pentingnya Kemasan Makanan yang Praktis dan Higienis untuk Produk Dimsum" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="kemasan-dimsum.html">Pentingnya Kemasan Makanan yang Praktis dan Higienis untuk Produk Dimsum</a></h2>
+   <p>Dalam bisnis kuliner, kualitas makanan bukan satu-satunya hal yang perlu diperhatikan.…</p>
+   <a class="read-more" href="kemasan-dimsum.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="mentai-camilan-praktis.html"><img src="./dimsum-mentai-hero.webp" alt="Dimsum Mentai sebagai Camilan Praktis untuk Menemani Aktivitas Sehari-hari" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="mentai-camilan-praktis.html">Dimsum Mentai sebagai Camilan Praktis untuk Menemani Aktivitas Sehari-hari</a></h2>
+   <p>Di tengah aktivitas sehari-hari yang semakin padat, banyak orang mencari camilan…</p>
+   <a class="read-more" href="mentai-camilan-praktis.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="tips-memilih-dimsum.html"><img src="./dimsum-yum-story.webp" alt="Tips Memilih Dimsum yang Enak, Lembut, dan Berkualitas" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="tips-memilih-dimsum.html">Tips Memilih Dimsum yang Enak, Lembut, dan Berkualitas</a></h2>
+   <p>Tips Memilih Dimsum yang Enak, Lembut, dan Berkualitas Dimsum menjadi pilihan…</p>
+   <a class="read-more" href="tips-memilih-dimsum.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article><article class="article-card">
+  <a class="article-image" href="artikel-kami.html"><img src="./dimsum-mentai-hero.webp" alt="Dimsum Mentai: Perpaduan Dimsum Lembut dan Saus Creamy yang Bikin Nagih" loading="lazy"></a>
+  <div class="article-content"><div class="article-meta">Dimsum Yum <span>•</span> 20 Oktober 2026</div>
+   <h2><a href="artikel-kami.html">Dimsum Mentai: Perpaduan Dimsum Lembut dan Saus Creamy yang Bikin Nagih</a></h2>
+   <p>Dimsum lembut yang disiram saus mentai creamy dan gurih, rasanya bikin susah berhenti…</p>
+   <a class="read-more" href="artikel-kami.html">Baca selengkapnya <span>→</span></a>
+  </div>
+ </article></div><div class="back-home"><a href="index-dimsum-yum-footer-baru.html">← Kembali ke Beranda</a></div></div></section>
+</main>
+<section class="contact-footer" id="footer-kontak">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-about">
+<div class="footer-brand"><span class="brand-mark"><img src="./wp-content/uploads/2026/10/logo-dimsum-yum.png" alt="Logo Dimsum Yum"></span><span class="footer-brand-name">Dimsum Yum</span></div>
+<p class="footer-intro">Yum Banget! Nikmati dimsum homemade dengan pilihan Dimsum Original, Mentai, Mentai Mix Keju, dan Mentai Full Keju. Dibuat untuk menemani waktu santaimu.</p>
+</div>
+<div>
+<h2>Jelajahi</h2>
+<nav aria-label="Navigasi footer" class="footer-links">
+<a href="index-dimsum-yum-footer-baru.html#beranda">Beranda</a><a href="menu.html">Menu Dimsum</a><a href="tentang.html">Tentang Kami</a><a href="artikel.html">Artikel</a><a href="via-online.html">Via Online</a>
+</nav>
+</div>
+<div>
+<h2>Hubungi Kami</h2>
+<div class="contact-details">
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">☎</span><a href="tel:+6287829714880">+62 878 2971 4880</a></div>
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">✉</span><a href="mailto:dimsumyum@gmail.com">dimsumyum@gmail.com</a></div>
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">⌖</span><span>Jl. Lettu Ismail No.11, Gawanan, Sukoharjo, Kec. Sukoharjo, Kabupaten Sukoharjo, Jawa Tengah 57512, Indonesia</span></div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">© 2026 Dimsum Yum. Yum Banget! Dibuat dengan sepenuh hati.</div>
+</div>
+</section>
+<script>const toggle=document.getElementById('menuToggle');const links=document.getElementById('navLinks');if(toggle&&links){toggle.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));}</script>
+<script src="keranjang.js"></script>
+</body></html>

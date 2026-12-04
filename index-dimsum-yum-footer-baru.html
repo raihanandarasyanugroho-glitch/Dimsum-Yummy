@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+
+<html lang="id">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Dimsum Yum — dimsum original dan dimsum mentai dengan pilihan mix keju dan full keju. Pesan sekarang melalui WhatsApp." name="description"/>
+<title>Dimsum Yum — Yum Banget!</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&amp;family=Pacifico&amp;display=swap" rel="stylesheet"/>
+<style>
+    :root{--cream:#fff5e9;--cream2:#ffead2;--orange:#ff6900;--orange2:#ff8b20;--brown:#48200e;--brown2:#6c3921;--white:#fffdfa;--shadow:0 12px 30px rgba(117,57,15,.12)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--brown);font-family:Nunito,Arial,sans-serif}a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(255,248,239,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(100,48,16,.08)}.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:25px;line-height:1}.brand-mark{width:43px;height:43px;border-radius:50%;background:var(--orange);color:white;display:grid;place-items:center;font-size:24px}.brand span:last-child{font-family:Pacifico,cursive}.links{display:flex;align-items:center;gap:30px;font-weight:800}.links a{padding:12px 0}.links a:hover{color:var(--orange)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:var(--orange);color:white;padding:13px 22px;border-radius:999px;font-weight:900;box-shadow:0 6px 14px rgba(255,105,0,.22);transition:.2s}.nav-cta:hover,.btn:hover{background:#e95d00;transform:translateY(-2px)}.menu-toggle{display:none;border:0;background:transparent;font-size:28px;color:var(--brown)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 20%,#ffc27b 0 15%,transparent 35%),linear-gradient(115deg,#fff8ef 0%,#ffe6c9 55%,#ffbd70 100%);padding:70px 0 58px}.hero:before,.hero:after{content:"";position:absolute;border:2px solid rgba(255,139,32,.25);border-radius:50%;width:300px;height:300px}.hero:before{left:-190px;bottom:-150px}.hero:after{right:-180px;top:-180px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1.05fr;align-items:center;gap:42px}.eyebrow{display:inline-block;color:var(--orange);font-weight:900;letter-spacing:2px;text-transform:uppercase;font-size:13px}.hero h1{font-size:clamp(48px,7vw,86px);line-height:.98;margin:16px 0 10px;font-weight:900;letter-spacing:-3px}.hero h1 span{font-family:Pacifico,cursive;color:var(--orange);font-weight:400;letter-spacing:0}.hero p{font-size:19px;line-height:1.65;color:var(--brown2);max-width:490px;margin:20px 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--brown);border-radius:999px;padding:11px 20px;font-weight:900}.hero-photo{position:relative;min-height:390px;border-radius:48% 48% 28px 28px;overflow:hidden;box-shadow:0 22px 50px rgba(100,44,8,.2);background:#d88938}.hero-photo img{width:100%;height:100%;min-height:390px;object-fit:cover;display:block}.photo-note{position:absolute;right:18px;bottom:18px;background:var(--white);padding:13px 18px;border-radius:16px;font-family:Pacifico,cursive;font-size:18px;box-shadow:var(--shadow);transform:rotate(-3deg)}
+    .section{padding:62px 0}.section-head{text-align:center;margin:0 auto 30px;max-width:650px}.section-head .eyebrow{margin-bottom:8px}.section-head h2{font-size:clamp(30px,4vw,42px);margin:0 0 8px;font-weight:900}.section-head p{margin:0;color:#805b43;line-height:1.6}.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}.product{background:var(--white);border:1px solid #ffe0bf;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s}.product:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(117,57,15,.17)}.product-img{height:205px;overflow:hidden;background:#f5d2a7}.product-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}.product:hover .product-img img{transform:scale(1.05)}.product-content{padding:18px 18px 20px;text-align:center}.product h3{font-family:Pacifico,cursive;font-size:21px;font-weight:400;margin:0 0 8px}.product p{font-size:14px;line-height:1.55;color:#76533d;min-height:44px;margin:0 0 16px}.product .btn{width:100%;padding:11px 14px;font-size:14px}
+    .article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.article-card{background:var(--white);border:1px solid #ffe0bf;border-radius:20px;padding:24px;box-shadow:var(--shadow)}.article-card h3{margin:0 0 8px;font-size:21px}.article-card p{margin:0;color:#76533d;line-height:1.7}.location-box{background:#fffaf4;border:1px solid #f5ddc4;border-radius:24px;padding:32px;text-align:center;box-shadow:var(--shadow)}.location-box p{color:#76533d;line-height:1.7;max-width:650px;margin:10px auto 20px}.features{padding:26px 0 60px}.feature-strip{background:#fffaf4;border:1px solid #f5ddc4;border-radius:24px;box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(4,1fr);padding:20px 10px}.feature{display:flex;justify-content:center;align-items:center;gap:12px;padding:8px 12px;border-right:1px solid #d9b89c;font-weight:900}.feature:last-child{border:0}.feature-icon{font-size:27px;color:var(--orange)}.about{background:#ffead4}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:42px}.about-art{border-radius:26px;overflow:hidden;box-shadow:var(--shadow);height:330px;background:#f3c18c}.about-art img{width:100%;height:100%;object-fit:cover}.about h2{font-size:clamp(30px,4vw,42px);margin:8px 0 15px}.about p{line-height:1.8;color:#76533d}.contact-card{background:var(--brown);color:#fff5e9;border-radius:26px;padding:38px;text-align:center;box-shadow:var(--shadow)}.contact-card h2{font-size:34px;margin:0 0 10px}.contact-card p{color:#f4d8c0;line-height:1.7;max-width:620px;margin:0 auto 22px}.contact-card .btn{background:var(--orange2)}body > footer{display:none}
+    @media(max-width:900px){.menu-grid{grid-template-columns:repeat(2,1fr)}.hero-grid{gap:25px}.hero-photo,.hero-photo img{min-height:330px}.links{gap:16px}.feature{font-size:14px}}
+    @media(max-width:650px){.nav{min-height:68px}.links{display:none;position:absolute;left:0;right:0;top:68px;background:#fff8ef;padding:18px 5%;flex-direction:column;align-items:flex-start;gap:8px;border-bottom:1px solid #f0d8c0}.links.open{display:flex}.nav-cta{display:none}.menu-toggle{display:block}.hero{padding:46px 0}.hero-grid{grid-template-columns:1fr}.hero h1{font-size:57px}.hero p{font-size:16px}.hero-photo,.hero-photo img{min-height:260px}.section{padding:48px 0}.menu-grid{gap:13px}.product-img{height:145px}.product-content{padding:14px 11px 15px}.product h3{font-size:17px}.product p{font-size:12px;min-height:55px}.product .btn{font-size:12px;padding:10px 8px}.feature-strip{grid-template-columns:repeat(2,1fr);gap:6px}.feature{border:0;justify-content:flex-start}.about-grid{grid-template-columns:1fr;gap:24px}.article-grid{grid-template-columns:1fr}.about-art{height:240px}.contact-card{padding:28px 20px}.contact-card h2{font-size:27px}}
+
+    .online-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:900px;margin:0 auto}
+    .online-card{background:var(--white);border:1px solid #ffe0bf;border-radius:22px;padding:26px 18px;text-align:center;box-shadow:var(--shadow);transition:transform .2s}
+    .online-card:hover{transform:translateY(-5px)}
+    .online-card-link{display:block;color:inherit;text-decoration:none;border-radius:22px;outline-offset:4px}
+    .online-card-link:focus-visible{outline:3px solid var(--orange)}
+    .online-visit{display:inline-flex;align-items:center;justify-content:center;margin-top:16px;padding:10px 17px;border-radius:999px;background:var(--orange);color:#fff;font-size:13px;font-weight:900;transition:.2s}
+    .online-card-link:hover .online-visit{background:#e95d00}
+    .online-logo img{display:block;width:auto;height:auto;max-width:210px;max-height:62px}.online-logo{height:76px;display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:12px}
+    .online-logo svg{display:block;width:auto;height:62px;max-width:100%}
+    .online-card h3{font-size:20px;margin:8px 0 5px;font-weight:900}
+    .online-card p{font-size:14px;color:#76533d;line-height:1.6;margin:0}
+    .online-note{text-align:center;color:#805b43;font-size:14px;line-height:1.6;max-width:760px;margin:24px auto 18px}
+    .online-action{text-align:center}
+    @media(max-width:650px){.online-grid{grid-template-columns:1fr;max-width:340px}.online-card{padding:22px 16px}}
+
+    .contact-footer{position:relative;overflow:hidden;background:linear-gradient(135deg,#48200e 0%,#612b12 58%,#78380f 100%);color:#fff5e9;padding:62px 0 48px}
+    .contact-footer:before{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(255,194,123,.16);border-radius:50%;right:-130px;top:-190px;box-shadow:0 0 0 28px rgba(255,194,123,.035),0 0 0 58px rgba(255,194,123,.025)}
+    .footer-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr 1fr;gap:48px;align-items:start}
+    .footer-brand{display:flex;align-items:center;gap:12px;font-size:28px;font-weight:900;margin-bottom:18px}
+    .footer-brand .brand-mark{flex:none;background:var(--orange);color:#fff}
+    .footer-brand-name{font-family:Pacifico,cursive}
+    .contact-footer h2{font-size:19px;line-height:1.25;margin:4px 0 18px;font-weight:900;color:#fff}
+    .contact-footer .footer-intro{font-size:15px;line-height:1.8;color:#f4d8c0;max-width:390px;margin:0}
+    .footer-links{display:grid;gap:12px;color:#f4d8c0;font-weight:700}
+    .footer-links a:hover,.contact-detail a:hover{color:#ffb45e}
+    .contact-details{display:grid;gap:17px}
+    .contact-detail{display:grid;grid-template-columns:30px 1fr;align-items:start;gap:12px;font-size:14px;line-height:1.65;color:#f4d8c0;overflow-wrap:anywhere}
+    .contact-detail .detail-icon{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:rgba(255,139,32,.18);color:#ffb45e;font-size:17px}
+    .footer-bottom{position:relative;z-index:1;border-top:1px solid rgba(255,245,233,.18);margin-top:42px;padding-top:22px;text-align:center;color:#e8c6a8;font-size:13px}
+    @media(max-width:800px){.footer-grid{grid-template-columns:1fr 1fr;gap:32px}.footer-about{grid-column:1/-1}}
+    @media(max-width:520px){.contact-footer{padding:46px 0 28px}.footer-grid{grid-template-columns:1fr;gap:28px}.footer-about{grid-column:auto}.footer-bottom{margin-top:30px}.contact-detail{font-size:14px}}
+
+  .brand-mark{background:none!important;width:54px!important;height:54px!important;font-size:0!important;overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}.brand>span:last-child{white-space:nowrap}@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important}.brand{font-size:22px}}@media(max-width:400px){.brand{font-size:18px;gap:8px}.brand-mark{width:40px!important;height:40px!important}.nav-cta[data-cart-open]{padding:8px 10px!important;margin-right:2px!important;gap:5px!important}}</style>
+</head>
+<body>
+<header class="topbar"><div class="container nav">
+<a class="brand" href="#beranda"><span class="brand-mark"><img src="./wp-content/uploads/2026/10/logo-dimsum-yum.png" alt="Logo Dimsum Yum"></span><span>Dimsum Yum</span></a>
+<nav class="links" id="navLinks"><a href="#beranda">⌂ Beranda</a><a href="menu.html">♨ Menu</a><a href="tentang.html">ⓘ Tentang</a><a href="artikel.html">▤ Artikel</a><a href="via-online.html">⌖ Via Online</a><a href="hubungi-kami.html">✉ Kontak</a></nav>
+<button class="nav-cta" type="button" data-cart-open aria-label="Buka keranjang"><span aria-hidden="true">🛒</span><span class="cart-label">Keranjang</span><span class="cart-badge" data-cart-count>0</span></button>
+<button aria-label="Buka menu" class="menu-toggle" id="menuToggle">☰</button>
+</div></header>
+<main>
+<section class="hero" id="beranda"><div class="container hero-grid">
+<div><span class="eyebrow">Homemade • Fresh • Lezat</span><h1>Dimsum <span>Yum!</span></h1><p>Yum Banget! Dimsum lembut dengan pilihan rasa original dan saus mentai creamy, lengkap dengan topping keju yang melimpah.</p><div class="hero-actions"><a class="btn" href="menu.html">Lihat Menu →</a><a class="btn-outline" href="hubungi-kami.html">Hubungi Kami</a></div></div>
+<div class="hero-photo"><img alt="Dimsum mentai hangat dengan saus creamy" src="dimsum-mentai-hero.webp"/><div class="photo-note">Sekali coba, pasti ketagihan!</div></div>
+</div></section>
+<section class="section" id="menu"><div class="container"><div class="section-head"><span class="eyebrow">Favorit dari Dimsum Yum</span><h2>Menu Andalan Kami</h2><p>Pilih rasa favoritmu dan nikmati dimsum yang lembut, gurih, serta dibuat dengan sepenuh hati.</p></div>
+<div class="menu-grid">
+<article class="product"><div class="product-img"><img alt="Dimsum Original" src="./wp-content/uploads/2026/10/dimsum-original.jpg"/></div><div class="product-content"><h3>Dimsum Original</h3><p>Dimsum klasik dengan rasa gurih dan tekstur lembut.</p><button class="btn" type="button" data-add="original">🛒 Tambah ke Keranjang</button></div></article>
+<article class="product"><div class="product-img"><img alt="Dimsum Mentai" src="./wp-content/uploads/2026/10/dimsum-mentai.jpg"/></div><div class="product-content"><h3>Dimsum Mentai</h3><p>Perpaduan dimsum lembut dengan saus mentai creamy.</p><button class="btn" type="button" data-add="mentai">🛒 Tambah ke Keranjang</button></div></article>
+<article class="product"><div class="product-img"><img alt="Dimsum Mentai Mix Keju" src="./wp-content/uploads/2026/10/mentai-mix-keju.jpg"/></div><div class="product-content"><h3>Mentai Mix Keju</h3><p>Mentai lezat dengan tambahan keju yang melimpah.</p><button class="btn" type="button" data-add="mix">🛒 Tambah ke Keranjang</button></div></article>
+<article class="product"><div class="product-img"><img alt="Dimsum Mentai Full Keju" src="./wp-content/uploads/2026/10/mentai-full-keju.jpg"/></div><div class="product-content"><h3>Mentai Full Keju</h3><p>Sensasi mentai dengan keju full di setiap gigitan.</p><button class="btn" type="button" data-add="full">🛒 Tambah ke Keranjang</button></div></article>
+</div>
+</div></section>
+<section class="features"><div class="container feature-strip"><div class="feature"><span class="feature-icon">✦</span><span>Bahan Berkualitas</span></div><div class="feature"><span class="feature-icon">♨</span><span>Dibuat dengan Cinta</span></div><div class="feature"><span class="feature-icon">♡</span><span>Rasa Lezat Bikin Nagih</span></div><div class="feature"><span class="feature-icon">❄</span><span>Fresh Setiap Hari</span></div></div></section>
+<section class="section about" id="tentang"><div class="container about-grid"><div class="about-art"><img alt="Dimsum Yum dengan topping mentai" src="dimsum-yum-story.webp"/></div><div><span class="eyebrow">Cerita Dimsum Yum</span><h2>Lezat, Lembut, dan Penuh Rasa di Setiap Gigitan!</h2><p>Dimsum Yum menghadirkan dimsum homemade dengan pilihan rasa yang disukai. Mulai dari Dimsum Original yang gurih hingga Dimsum Mentai dengan pilihan topping mix keju dan full keju.</p><p>Kami mengutamakan rasa, kualitas bahan, kebersihan, dan penyajian yang praktis agar setiap pesanan menjadi pengalaman yang menyenangkan.</p><a class="btn" href="tentang.html">Kenali Kami →</a></div></div></section>
+<section class="section" id="artikel"><div class="container"><div class="section-head"><span class="eyebrow">Artikel Dimsum Yum</span><h2>Cerita di Balik Setiap Gigitan</h2><p>Kenali pilihan rasa dan kelezatan menu andalan Dimsum Yum.</p></div><div class="article-grid"><article class="article-card"><h3>Dimsum Original, Gurih dan Lembut</h3><p>Pilihan klasik untuk kamu yang menyukai cita rasa gurih. Dimsum Original cocok dinikmati kapan saja, sebagai camilan maupun teman berkumpul.</p></article><article class="article-card"><h3>Kenikmatan Saus Mentai dan Keju</h3><p>Untuk pencinta rasa creamy, tersedia Dimsum Mentai, Mentai Mix Keju, dan Mentai Full Keju. Pilih varian favoritmu sesuai selera!</p></article></div></div></section>
+<section class="section" id="lokasi"><div class="container"><div class="section-head"><span class="eyebrow">Pesan dengan Mudah</span><h2>Temukan Dimsum Yum via Online</h2><p>Nikmati Dimsum Yum dari rumah. Kamu bisa mencari dan memesan melalui aplikasi pesan antar favoritmu.</p></div><div class="online-grid">
+<a aria-label="Buka ShopeeFood" class="online-card-link" href="https://shopee.co.id/universal-link/now-food/shop/22022131?deep_and_deferred=1&amp;shareChannel=copy_link" rel="noopener noreferrer" target="_blank"><article class="online-card"><div aria-label="Logo ShopeeFood" class="online-logo"><img src="./wp-content/uploads/2026/10/logo-shopeefood.png" alt="Logo ShopeeFood" loading="lazy"></div><h3>ShopeeFood</h3><p>Buka layanan ShopeeFood untuk mencari Dimsum Yum.</p><span class="online-visit">Buka ShopeeFood →</span></article></a>
+<a aria-label="Buka GoFood" class="online-card-link" href="https://gofood.link/a/PV9bScA" rel="noopener noreferrer" target="_blank"><article class="online-card"><div aria-label="Logo GoFood" class="online-logo"><img src="./wp-content/uploads/2026/10/logo-gofood.png" alt="Logo GoFood" loading="lazy"></div><h3>GoFood</h3><p>Buka layanan GoFood untuk mencari Dimsum Yum.</p><span class="online-visit">Buka GoFood →</span></article></a>
+<a aria-label="Buka GrabFood" class="online-card-link" href="https://food.grab.com/id/id/" rel="noopener noreferrer" target="_blank"><article class="online-card"><div aria-label="Logo GrabFood" class="online-logo"><img src="./wp-content/uploads/2026/10/logo-grabfood.png" alt="Logo GrabFood" loading="lazy"></div><h3>GrabFood</h3><p>Buka layanan GrabFood untuk mencari Dimsum Yum.</p><span class="online-visit">Buka GrabFood →</span></article></a>
+</div><p class="online-note">Pilih salah satu layanan di atas untuk membuka platform pemesanan online. Cari nama toko Dimsum Yum di aplikasi tersebut.</p></div></section>
+<section class="section" id="kontak"><div class="container"><div class="contact-card"><h2>Lagi Ngidam Dimsum Yum?</h2><p>Pilih varian favoritmu dan pesan langsung melalui WhatsApp. Kami siap membantu pesananmu!</p><a class="btn" href="https://wa.me/6287829714880?text=Halo%20Dimsum%20Yum%2C%20saya%20ingin%20pesan%20dimsum.">☏ Pesan via WhatsApp →</a></div></div></section>
+</main>
+<section class="contact-footer" id="footer-kontak">
+<div class="container">
+<div class="footer-grid">
+<div class="footer-about">
+<div class="footer-brand"><span class="brand-mark"><img src="./wp-content/uploads/2026/10/logo-dimsum-yum.png" alt="Logo Dimsum Yum"></span><span class="footer-brand-name">Dimsum Yum</span></div>
+<p class="footer-intro">Yum Banget! Nikmati dimsum homemade dengan pilihan Dimsum Original, Mentai, Mentai Mix Keju, dan Mentai Full Keju. Dibuat untuk menemani waktu santaimu.</p>
+</div>
+<div>
+<h2>Jelajahi</h2>
+<nav aria-label="Navigasi footer" class="footer-links">
+<a href="#beranda">Beranda</a><a href="menu.html">Menu Dimsum</a><a href="tentang.html">Tentang Kami</a><a href="artikel.html">Artikel</a><a href="via-online.html">Via Online</a>
+</nav>
+</div>
+<div>
+<h2>Hubungi Kami</h2>
+<div class="contact-details">
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">☎</span><a href="tel:+6287829714880">+62 878 2971 4880</a></div>
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">✉</span><a href="mailto:dimsumyum@gmail.com">dimsumyum@gmail.com</a></div>
+<div class="contact-detail"><span aria-hidden="true" class="detail-icon">⌖</span><span>Jl. Lettu Ismail No.11, Gawanan, Sukoharjo, Kec. Sukoharjo, Kabupaten Sukoharjo, Jawa Tengah 57512, Indonesia</span></div>
+</div>
+</div>
+</div>
+<div class="footer-bottom">© 2026 Dimsum Yum. Yum Banget! Dibuat dengan sepenuh hati.</div>
+</div>
+</section>
+<footer><div class="container">© 2026 Dimsum Yum. Yum Banget! Dibuat dengan sepenuh hati.</div></footer>
+<script>const toggle=document.getElementById('menuToggle');const links=document.getElementById('navLinks');toggle.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
+<script src="keranjang.js"></script>
+</body>
+</html>
