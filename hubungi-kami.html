@@ -42,7 +42,7 @@
 .order-online{padding:20px 0 80px}.order-links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.order-links a{display:inline-block;background:var(--white);border:1px solid #f3dfc9;border-radius:30px;padding:13px 24px;font-weight:900;box-shadow:var(--shadow)}.order-links a:hover{border-color:var(--orange);color:var(--orange)}
 @media(max-width:900px){.contact-cards{grid-template-columns:repeat(2,minmax(0,1fr))}.contact-split .wrap{grid-template-columns:1fr}}
 @media(max-width:650px){.contact-cards{grid-template-columns:1fr}.contact-page{padding-top:50px}}
-.brand-mark{background:none!important;width:54px!important;height:54px!important;font-size:0!important;overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}.brand>span:last-child{white-space:nowrap}@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important}.brand{font-size:22px}}@media(max-width:400px){.brand{font-size:18px;gap:8px}.brand-mark{width:40px!important;height:40px!important}.nav-cta[data-cart-open]{padding:8px 10px!important;margin-right:2px!important;gap:5px!important}}</style></head><body>
+.brand-mark{background:none!important;width:54px!important;height:54px!important;font-size:0!important;overflow:hidden}.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}.brand>span:last-child{white-space:nowrap}@media(max-width:650px){.brand-mark{width:46px!important;height:46px!important}.brand{font-size:22px}}@media(max-width:400px){.brand{font-size:18px;gap:8px}.brand-mark{width:40px!important;height:40px!important}.nav-cta[data-cart-open]{padding:8px 10px!important;margin-right:2px!important;gap:5px!important}}.msg-form textarea{min-height:104px}</style></head><body>
 <header class="topbar"><div class="container nav">
 <a class="brand" href="index.html#beranda"><span class="brand-mark"><img src="./wp-content/uploads/2026/10/logo-dimsum-yum.png" alt="Logo Dimsum Yum"></span><span>Dimsum Yum</span></a>
 <nav class="links" id="navLinks"><a href="index.html#beranda">⌂ Beranda</a><a href="menu.html">♨ Menu</a><a href="tentang.html">ⓘ Tentang</a><a href="artikel.html">▤ Artikel</a><a href="via-online.html">⌖ Via Online</a><a href="hubungi-kami.html" aria-current="page">✉ Kontak</a></nav>
@@ -60,10 +60,11 @@
 </div></div></section>
 
 <section class="contact-split"><div class="container wrap">
-<div class="msg-card"><h2>Kirim Pesan</h2><p>Tulis pertanyaanmu di bawah ini. Pesan akan terbuka di WhatsApp dan dikirim ke Dimsum Yum.</p>
+<div class="msg-card"><h2>Kritik &amp; Saran</h2><p>Tulis kritik dan saranmu di bawah ini. Pesan akan terbuka di WhatsApp dan dikirim ke Dimsum Yum.</p>
 <form class="msg-form" id="msgForm" novalidate>
 <div><label for="mName">Nama *</label><input id="mName" type="text" maxlength="60" autocomplete="name" placeholder="Nama kamu"></div>
-<div><label for="mText">Pesan *</label><textarea id="mText" maxlength="500" placeholder="Tulis pesanmu di sini"></textarea></div>
+<div><label for="mKritik">Kritik</label><textarea id="mKritik" maxlength="500" placeholder="Tulis kritikmu di sini"></textarea></div>
+<div><label for="mSaran">Saran</label><textarea id="mSaran" maxlength="500" placeholder="Tulis saranmu di sini"></textarea></div>
 <div class="err" id="mErr" role="alert"></div>
 <button class="btn" type="submit">☏ Kirim via WhatsApp →</button>
 </form></div>
@@ -100,9 +101,11 @@
 </section>
 
 <script>
-(function(){var f=document.getElementById('msgForm');f.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('mName').value.trim(),m=document.getElementById('mText').value.trim(),er=document.getElementById('mErr');
-if(!n||!m){er.textContent='Mohon isi nama dan pesan dulu ya.';return}er.textContent='';
-var url='https://wa.me/6287829714880?text='+encodeURIComponent('Halo Dimsum Yum, saya '+n+'.\n\n'+m);
+(function(){var f=document.getElementById('msgForm');f.addEventListener('submit',function(e){e.preventDefault();var n=document.getElementById('mName').value.trim(),k=document.getElementById('mKritik').value.trim(),s=document.getElementById('mSaran').value.trim(),er=document.getElementById('mErr');
+if(!n){er.textContent='Mohon isi namamu dulu ya.';return}
+if(!k&&!s){er.textContent='Mohon isi kritik atau saran (boleh salah satu).';return}er.textContent='';
+var msg='Halo Dimsum Yum, saya '+n+'.';if(k)msg+='\n\n*Kritik:*\n'+k;if(s)msg+='\n\n*Saran:*\n'+s;
+var url='https://wa.me/6287829714880?text='+encodeURIComponent(msg);
 var w=window.open(url,'_blank','noopener');if(!w)location.href=url;});})();
 </script>
 <script>const toggle=document.getElementById('menuToggle');const links=document.getElementById('navLinks');if(toggle&&links){toggle.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));}</script>
