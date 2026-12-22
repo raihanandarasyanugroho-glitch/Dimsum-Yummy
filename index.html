@@ -66,7 +66,7 @@
 <div class="hero-photo"><img alt="Dimsum mentai hangat dengan saus creamy" src="dimsum-mentai-hero.webp"/><div class="photo-note">Sekali coba, pasti ketagihan!</div></div>
 </div></section>
 <section class="section video-section" id="video"><div class="container"><div class="section-head"><span class="eyebrow">Lihat Videonya</span><h2>Kenalan dengan Dimsum Yum</h2><p>Tonton video singkat tentang dimsum yang lembut, saus mentai yang creamy, dan cara pesan yang gampang.</p></div>
-<div class="video-frame"><video controls preload="metadata" playsinline poster="./video/dimsum-yum-poster.jpg" aria-label="Video promosi Dimsum Yum"><source src="./video/dimsum-yum.mp4" type="video/mp4">Browser kamu belum mendukung pemutar video. <a href="./video/dimsum-yum.mp4">Unduh videonya di sini</a>.</video></div></div></section>
+<div class="video-frame"><video id="promoVideo" controls autoplay muted loop playsinline preload="auto" poster="./video/dimsum-yum-poster.jpg" aria-label="Video promosi Dimsum Yum"><source src="./video/dimsum-yum.mp4" type="video/mp4">Browser kamu belum mendukung pemutar video. <a href="./video/dimsum-yum.mp4">Unduh videonya di sini</a>.</video></div></div></section>
 <section class="section" id="menu"><div class="container"><div class="section-head"><span class="eyebrow">Favorit dari Dimsum Yum</span><h2>Menu Andalan Kami</h2><p>Pilih rasa favoritmu dan nikmati dimsum yang lembut, gurih, serta dibuat dengan sepenuh hati.</p></div>
 <div class="menu-grid">
 <article class="product"><div class="product-img"><img alt="Dimsum Original" src="./wp-content/uploads/2026/10/dimsum-original.jpg"/></div><div class="product-content"><h3>Dimsum Original</h3><p>Dimsum klasik dengan rasa gurih dan tekstur lembut.</p><button class="btn" type="button" data-add="original">🛒 Tambah ke Keranjang</button></div></article>
@@ -107,6 +107,18 @@
 </section>
 <footer><div class="container">© 2026 Dimsum Yum. Yum Banget! Dibuat dengan sepenuh hati.</div></footer>
 <script>const toggle=document.getElementById('menuToggle');const links=document.getElementById('navLinks');toggle.addEventListener('click',()=>links.classList.toggle('open'));links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));</script>
+<script>
+(function(){var v=document.getElementById('promoVideo');if(!v)return;
+var auto=false,userPaused=false;v.muted=true;
+function go(){var p=v.play();if(p&&p.catch)p.catch(function(){});}
+function stop(){if(!v.paused){auto=true;v.pause();}}
+v.addEventListener('pause',function(){if(auto){auto=false;return;}if(!v.ended)userPaused=true;});
+v.addEventListener('play',function(){userPaused=false;});
+if('IntersectionObserver' in window){
+ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>=.4){if(!userPaused)go();}else{stop();}});},{threshold:[0,.4,.8]}).observe(v);
+}else{go();}
+})();
+</script>
 <script src="keranjang.js"></script>
 </body>
 </html>
